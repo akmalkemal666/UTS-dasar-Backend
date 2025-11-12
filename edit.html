@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3 class="fw-bold text-warning mb-3">Edit Armada</h3>
+
+<form method="POST" class="card p-4 shadow-sm">
+  <div class="mb-3">
+    <label>Nama Armada</label>
+    <input type="text" name="nama" value="{{ travel.nama }}" class="form-control">
+  </div>
+  <div class="mb-3">
+    <label>Kapasitas</label>
+    <input type="number" name="kapasitas" value="{{ travel.kapasitas }}" class="form-control">
+  </div>
+  <div class="mb-3">
+    <label>Tujuan</label>
+    <input type="text" name="tujuan" value="{{ travel.tujuan }}" class="form-control">
+  </div>
+  <button class="btn btn-success">Update</button>
+</form>
+
+{% endblock %}

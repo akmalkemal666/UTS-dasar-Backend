@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3 class="fw-bold text-primary mb-3">Tambah Armada Baru</h3>
+
+<form method="POST" class="card p-4 shadow-sm">
+  <div class="mb-3">
+    <label>Nama Armada</label>
+    <input type="text" name="nama" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label>Kapasitas</label>
+    <input type="number" name="kapasitas" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label>Tujuan</label>
+    <input type="text" name="tujuan" class="form-control" required>
+  </div>
+  <button class="btn btn-primary">Simpan</button>
+</form>
+
+{% endblock %}

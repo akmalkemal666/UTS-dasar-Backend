@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="section-title">Daftar Armada Travel ✨</h2>
+
+<div class="row g-4 justify-content-center">
+  {% for t in armada %}
+  <div class="col-md-5">
+    <div class="card card-travel">
+      <img src="https://source.unsplash.com/700x400/?luxury,van" class="card-img-top">
+      <div class="card-body text-white">
+        <h4 class="card-title">{{ t.nama }}</h4>
+        <p class="info">🚐 Kapasitas: {{ t.kapasitas }} Orang</p>
+        <p class="info">📍 Tujuan: {{ t.tujuan }}</p>
+        <a href="/edit/{{ t.id }}" class="btn btn-gold">Edit</a>
+        <a href="/delete/{{ t.id }}" class="btn btn-danger"
+           onclick="return confirm('Hapus armada ini?')">Hapus</a>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+{% endblock %}

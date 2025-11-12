@@ -1,0 +1,89 @@
+body {
+    background: #000;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: url('https://source.unsplash.com/1600x900/?luxury,bus,travel') center/cover;
+    position: relative;
+}
+.hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+.hero-title, .hero-subtitle {
+    position: relative;
+    z-index: 2;
+}
+.hero-title {
+    font-size: 50px;
+    font-weight: 700;
+    color: #c9a227;
+    text-shadow: 0 0 20px rgba(201,162,39,0.7);
+}
+.hero-subtitle {
+    font-size: 20px;
+    color: #eee;
+}
+
+/* NAVBAR */
+.navbar {
+    border-bottom: 1px solid #c9a227;
+}
+.nav-link:hover {
+    color: #c9a227 !important;
+}
+
+/* SECTION */
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #c9a227;
+    font-weight: 700;
+}
+
+/* CARD */
+.card-travel {
+    background: rgba(255,255,255,0.05);
+    border: 2px solid #c9a227;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.35s;
+}
+.card-travel:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(201,162,39,0.7);
+}
+.card-img-top {
+    height: 230px;
+    object-fit: cover;
+}
+
+/* BUTTON GOLD */
+.btn-gold {
+    background: linear-gradient(45deg, #c9a227, #f2d77e);
+    border: none;
+    color: #000;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.btn-gold:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(201,162,39,0.8);
+}
+
+.info {
+    color: #eee;
+}
+
+.footer {
+    border-top: 1px solid #c9a227;
+    color: #c9a227;
+    font-weight: 600;
+    margin-top: 30px;
+}
